@@ -13,7 +13,6 @@ MediaPipe 0.10.20 (AI Tracking
 NumPy (Coordinate arrays)
 
 Installation & SetupSince MediaPipe can be sensitive to Python versions, follow these exact steps:
-Clone the projectBashgit clone https://github.com/infoaryan/Air-Canvas-with-ML.git
 cd Air-Canvas-with-ML
 Install the specific compatible version of MediaPipeBashpip install opencv-python numpy mediapipe==0.10.20
 Run the scriptBashpython air_canvas_ml.py
